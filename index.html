@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Приклад Структури Вебсторінки</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>SiteName</h1> </div>
+            <div class="menu">
+                <ul>
+                    <li><a href="#">Головна</a></li> <li><a href="#">Про нас</a></li>
+                    <li><a href="#">Послуги</a></li>
+                    <li><a href="#">Контакти</a></li>
+                </ul>
+            </div>
+            <div class="user-profile">
+                <a href="#">Мій Профіль</a> </div>
+        </nav>
+    </header>
+
+    <main> <section> <h2>Вітаємо на нашому сайті!</h2>
+            <p>Це приклад основного вмісту вебсторінки. Тут буде розміщено важливу інформацію.</p>
+        </section>
+
+        <section id="contact">
+            <h2>Зв'яжіться з нами</h2>
+            <form action="#" method="POST">
+                <div>
+                    <label for="name">Ваше ім'я:</label>
+                    <input type="text" id="name" name="user_name" required>
+                </div>
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="user_email" required>
+                </div>
+                <div>
+                    <label for="message">Повідомлення:</label>
+                    <textarea id="message" name="user_message" rows="5" required></textarea>
+                </div>
+                <button type="submit">Надіслати</button>
+            </form>
+        </section>
+    </main>
+    
+    <footer> <p>&copy; 2025 Всі права захищені.</p>
+        <div class="social-links">
+            <a href="#">Facebook</a> | <a href="#">Twitter</a> | <a href="#">LinkedIn</a>
+        </div> </footer>
+    </footer>
+
+</body>
+</html>
